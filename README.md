@@ -1,4 +1,4 @@
-# AI-Powered Student Feedback Analyzer
+# AI-Powered Student Feedback Assessment
 
 **Estimated Time**: Please don't spend more than 3 hours
 
